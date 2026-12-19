@@ -1,0 +1,5 @@
+/* Copyright (c) 2026 ianhxy. Licensed under the ISC License (see LICENSE). */
+html, body, #root { margin: 0; height: 100%; background: #050205; overflow: hidden; }
+canvas { display: block; touch-action: none; }
+/* hide the mouse pointer everywhere; drag-orbit and scroll-zoom still work */
+html, body, canvas, * { cursor: none !important; }
